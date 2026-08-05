@@ -25,7 +25,7 @@
 
   <g transform="translate(-16,-16)">
     <!-- stems -->
-    <g stroke="#4F7259" stroke-width="3" fill="none" stroke-linecap="round">
+    <g stroke="#5A6656" stroke-width="3" fill="none" stroke-linecap="round">
       <path d="M105,105 C170,72 250,56 372,50"/>
       <path d="M105,105 C76,180 60,250 52,372"/>
       <path d="M112,112 C160,142 200,172 236,206"/>
@@ -34,51 +34,51 @@
     </g>
 
     <!-- leaves along the top-edge stem -->
-    <g fill="#7FA377">
+    <g fill="#848C7C">
       <use href="#leaf" transform="translate(160,76) rotate(-18)"/>
       <use href="#leaf" transform="translate(215,62) rotate(-10)"/>
       <use href="#leaf" transform="translate(272,54) rotate(-5)"/>
       <use href="#leaf" transform="translate(326,50) rotate(-2) scale(0.85)"/>
     </g>
-    <g fill="#46695A">
+    <g fill="#47544A">
       <use href="#leaf" transform="translate(188,72) rotate(160) scale(0.9)"/>
       <use href="#leaf" transform="translate(246,60) rotate(168) scale(0.9)"/>
       <use href="#leaf" transform="translate(300,53) rotate(172) scale(0.85)"/>
       <use href="#leaf" transform="translate(352,50) rotate(176) scale(0.75)"/>
     </g>
     <!-- leaves along the left-edge stem -->
-    <g fill="#7FA377">
+    <g fill="#848C7C">
       <use href="#leaf" transform="translate(80,180) rotate(64)"/>
       <use href="#leaf" transform="translate(62,258) rotate(78)"/>
       <use href="#leaf" transform="translate(54,326) rotate(84) scale(0.85)"/>
     </g>
-    <g fill="#46695A">
+    <g fill="#47544A">
       <use href="#leaf" transform="translate(72,218) rotate(240) scale(0.9)"/>
       <use href="#leaf" transform="translate(56,292) rotate(252) scale(0.9)"/>
       <use href="#leaf" transform="translate(52,352) rotate(258) scale(0.75)"/>
     </g>
     <!-- leaves along diagonal stem -->
-    <g fill="#7FA377">
+    <g fill="#848C7C">
       <use href="#leaf" transform="translate(158,140) rotate(28)"/>
       <use href="#leaf" transform="translate(205,178) rotate(36)"/>
     </g>
-    <g fill="#46695A">
+    <g fill="#47544A">
       <use href="#leaf" transform="translate(182,160) rotate(205) scale(0.85)"/>
     </g>
     <!-- filler leaves near the corner -->
-    <g fill="#46695A">
+    <g fill="#47544A">
       <use href="#leaf" transform="translate(112,70) rotate(-50) scale(0.8)"/>
       <use href="#leaf" transform="translate(66,116) rotate(215) scale(0.8)"/>
     </g>
 
     <!-- gold berries on sprig -->
-    <g fill="#B79B5B">
+    <g fill="#C9A46E">
       <circle cx="224" cy="36" r="6"/>
       <circle cx="208" cy="30" r="5"/>
       <circle cx="216" cy="50" r="4.5"/>
     </g>
     <!-- navy berries at bottom of inner-left sprig -->
-    <g fill="#31538A">
+    <g fill="#2E5260">
       <circle cx="66" cy="258" r="6"/>
       <circle cx="80" cy="268" r="5"/>
       <circle cx="56" cy="272" r="4.5"/>
@@ -86,60 +86,60 @@
 
     <!-- big sorrowroot bloom -->
     <g transform="translate(105,105)">
-      <use href="#ff5" fill="#5D8FCB" transform="scale(1.7)"/>
-      <use href="#ff5" fill="#7FB0DE" transform="scale(1.05) rotate(36)"/>
-      <circle r="12" fill="#EACB8B"/>
-      <circle r="5" fill="#B79B5B"/>
+      <use href="#ff5" fill="#7A93B5" transform="scale(1.7)"/>
+      <use href="#ff5" fill="#A8BCD4" transform="scale(1.05) rotate(36)"/>
+      <circle r="12" fill="#E8D0A0"/>
+      <circle r="5" fill="#C9A46E"/>
     </g>
 
     <!-- coral rose -->
     <g transform="translate(196,58)">
-      <circle r="27" fill="#DA8065"/>
-      <g stroke="#C05F4B" stroke-width="3.5" fill="none" stroke-linecap="round">
+      <circle r="27" fill="#D4A9A4"/>
+      <g stroke="#B08A84" stroke-width="3.5" fill="none" stroke-linecap="round">
         <path d="M-15,4 a15,15 0 1 1 26,9"/>
         <path d="M-6,-2 a8,8 0 1 1 12,6"/>
       </g>
-      <circle cx="2" cy="2" r="3" fill="#C05F4B"/>
+      <circle cx="2" cy="2" r="3" fill="#B08A84"/>
     </g>
 
     <!-- blush folk flower -->
     <g transform="translate(62,196)">
-      <use href="#ff5" fill="#E8A796" transform="scale(0.85)"/>
-      <circle r="6" fill="#B79B5B"/>
+      <use href="#ff5" fill="#D8BCB4" transform="scale(0.85)"/>
+      <circle r="6" fill="#C9A46E"/>
     </g>
 
     <!-- periwinkle aster -->
     <g transform="translate(162,162)">
-      <use href="#aster" fill="#A8C6EC"/>
-      <circle r="7" fill="#31538A"/>
-      <circle r="2.6" fill="#EACB8B"/>
+      <use href="#aster" fill="#BCCCDC"/>
+      <circle r="7" fill="#2E5260"/>
+      <circle r="2.6" fill="#E8D0A0"/>
     </g>
 
     <!-- small navy flowers -->
     <g transform="translate(252,152)">
-      <use href="#ff5" fill="#31538A" transform="scale(0.45)"/>
-      <circle r="3.4" fill="#EACB8B"/>
+      <use href="#ff5" fill="#2E5260" transform="scale(0.45)"/>
+      <circle r="3.4" fill="#E8D0A0"/>
     </g>
     <g transform="translate(44,92)">
-      <use href="#ff5" fill="#31538A" transform="scale(0.4)"/>
-      <circle r="3" fill="#EACB8B"/>
+      <use href="#ff5" fill="#2E5260" transform="scale(0.4)"/>
+      <circle r="3" fill="#E8D0A0"/>
     </g>
 
     <!-- tiny blush flower low -->
     <g transform="translate(100,262)">
-      <use href="#ff5" fill="#E8A796" transform="scale(0.5)"/>
-      <circle r="3.6" fill="#B79B5B"/>
+      <use href="#ff5" fill="#D8BCB4" transform="scale(0.5)"/>
+      <circle r="3.6" fill="#C9A46E"/>
     </g>
 
     <!-- coral buds near rose -->
-    <g fill="#DA8065">
+    <g fill="#D4A9A4">
       <ellipse cx="246" cy="84" rx="6" ry="9" transform="rotate(28 246 84)"/>
       <ellipse cx="262" cy="98" rx="4.5" ry="7" transform="rotate(34 262 98)"/>
     </g>
-    <path d="M196,58 C220,70 240,80 262,98" stroke="#4F7259" stroke-width="2.5" fill="none"/>
+    <path d="M196,58 C220,70 240,80 262,98" stroke="#5A6656" stroke-width="2.5" fill="none"/>
 
     <!-- scattered gold dots -->
-    <g fill="#B79B5B" opacity="0.9">
+    <g fill="#C9A46E" opacity="0.9">
       <circle cx="305" cy="95" r="3"/>
       <circle cx="330" cy="65" r="2.4"/>
       <circle cx="285" cy="130" r="2.4"/>
