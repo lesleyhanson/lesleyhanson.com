@@ -727,6 +727,7 @@ body{background:#c5cbb3 url(../images/cross-wallpaper.jpg) repeat;background-siz
 .ws-tagline{font-family:var(--font-display);font-style:italic;font-size:clamp(1.4rem,2.4vw,1.8rem);color:var(--color-gold);margin:-.2em 0 1.4rem}
 .ws-welcome p{font-size:1.2rem;margin-bottom:.8em}
 .ws-blessing{font-family:var(--font-display);font-style:italic;font-size:1.45rem!important;color:#4c573e}
+.ws-found[hidden],.ws-recent[hidden]{display:none!important}
 .ws-found{margin:0 auto 1.6rem;padding:1rem 2rem;display:inline-block;border:1px solid #a48c59;outline:1px solid #a48c5966;outline-offset:-6px;background:#fffaf0}
 .ws-found-label{font:.72rem var(--font-utility);letter-spacing:.2em;text-transform:uppercase;color:var(--color-gold);margin:0}
 .ws-found-no{font-family:"Parisienne",var(--font-display),cursive;font-size:2.4rem;line-height:1.2;color:#4c573e;margin:0}
