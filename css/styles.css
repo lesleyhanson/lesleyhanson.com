@@ -778,3 +778,65 @@ body{background:#c5cbb3 url(../images/cross-wallpaper.jpg) repeat;background-siz
 .ws-report form{margin-top:1.5rem}
 .ws-form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 @media(max-width:600px){.ws-form-row{grid-template-columns:1fr}.ws-stats{gap:1.2rem}.ws-ledger{grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px}}
+
+/* ---------- Release edition, December 2026: softer sage, blush, blue flowers ---------- */
+/* Crosses stay, but whisper: a sage veil over the wallpaper */
+body{background:linear-gradient(#cdd2bc8c,#cdd2bc8c),url(../images/cross-wallpaper.jpg);background-size:auto,400px}
+.hero{background:linear-gradient(#c9cfb78c,#c9cfb78c),url(../images/cross-wallpaper.jpg);background-size:auto,400px}
+.invitation{background:linear-gradient(#eaeddfe0,#eaeddfe0),url(../images/cross-wallpaper.jpg) center/400px}
+@media(max-width:700px){body,.hero{background-size:auto,320px}}
+
+/* Little blue flowers */
+.eyebrow::before{width:16px;height:16px;background:url(../images/forget-me-not.svg) center/contain no-repeat;flex:none}
+.trilogy-preview .grid-3,.once-grid{position:relative}
+
+/* Release date + preorder */
+.release-date{font-family:var(--font-display);font-size:clamp(1.45rem,2.6vw,1.9rem);font-weight:600;line-height:1.2;color:#80652f;margin:.2rem 0 1.1rem}
+.btn-preorder{font-size:.95rem;padding:1.15em 2.1em;box-shadow:0 10px 22px -12px #303e30}
+.hero-actions{align-items:center}
+.hero-text-link{margin-left:.4rem}
+
+/* Blush author section */
+.section--blush,.section--tight.section--blush{background:#fbeee9;border-block:1px solid #e3c4b6;position:relative;overflow:hidden}
+.section--blush::after{content:"";position:absolute;right:-14px;bottom:-14px;width:clamp(90px,15vw,190px);aspect-ratio:1;background:url(../images/flower-sprig.svg) center/contain no-repeat;transform:scaleX(-1);opacity:.85;pointer-events:none}
+.section--blush .container{position:relative;z-index:1}
+
+/* For the girls who grew up believing in once upon a time */
+.once-upon{text-align:center;position:relative;overflow:hidden}
+.once-upon .eyebrow{justify-content:center}
+.once-upon h2{font-style:italic;font-size:clamp(2rem,4vw,3rem);max-width:17em;margin:0 auto .5em;text-wrap:balance}
+.once-intro{max-width:34em;margin:0 auto 2.2rem}
+.once-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:left}
+.once-card{display:flex;flex-direction:column;background:#fffaf0;border:1px solid #cbb27a;padding:1.6rem 1.4rem;transition:transform .2s ease,box-shadow .2s ease}
+.once-card:hover,.once-card:focus-visible{transform:translateY(-3px);box-shadow:0 14px 26px -18px #55462a99}
+.once-kind{font:.75rem var(--font-utility);letter-spacing:.08em;color:#5c69a3}
+.once-card h3{font-size:1.5rem;line-height:1.2;margin:.5rem 0 .5rem}
+.once-card p{margin:0 0 1rem;font-size:1.05rem}
+.once-go{margin-top:auto;color:#765d2d;font-style:italic}
+.once-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:2.2rem}
+@media(max-width:980px){.once-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.once-grid{grid-template-columns:1fr}}
+
+/* The Field Guide, open beside the signup */
+.newsletter-band .container.fg-grid{max-width:1120px;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.fg-book{display:block;text-align:center}
+.fg-spread{display:grid;grid-template-columns:1fr 1fr;transform:rotate(-2deg);box-shadow:0 26px 50px -18px #000c;transition:transform .35s ease;outline:6px solid #5b4630;border-radius:3px}
+.fg-book:hover .fg-spread{transform:rotate(0)}
+.fg-page{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;padding:1.6rem 1.3rem;min-height:370px;color:#2e3323;font-family:"IM Fell English",var(--font-body),serif;line-height:1.35}
+.fg-left{background:linear-gradient(90deg,#f4eddd 82%,#d9ccb0)}
+.fg-right{background:linear-gradient(270deg,#f4eddd 82%,#d9ccb0)}
+.fg-caps{font-size:.8rem;color:#7d6230}
+.fg-title{font-size:clamp(1.35rem,2.3vw,1.8rem);line-height:1.15}
+.fg-name{font-size:1.55rem;line-height:1}
+.fg-rule{color:#9c7c3c}
+.fg-ital{font-style:italic;font-size:.95rem;color:#55483a}
+.fg-page svg{width:135px;height:150px}
+.fg-right .fg-ital{color:#5d5f92}
+.fg-hand{font-family:"Homemade Apple",cursive;font-size:.72rem;line-height:1.8;color:#55483a}
+.fg-peek{display:inline-block;margin-top:1.6rem;color:#ecd9a5;font-style:italic;border-bottom:1px solid #ecd9a588}
+@media(max-width:860px){.newsletter-band .container.fg-grid{grid-template-columns:1fr}.fg-book{max-width:480px;margin:0 auto;width:100%}}
+@media(max-width:480px){.fg-page{padding:1.1rem .7rem;min-height:300px}.fg-page svg{width:100px;height:111px}}
+.once-upon h2{line-height:1.15}
+.hero-text-link{margin-left:.1rem}
+.newsletter-band .btn-gold{background:#dcbc6c;color:#29382b}
+.newsletter-band .btn-gold:hover{background:#ecd08a;color:#29382b}
