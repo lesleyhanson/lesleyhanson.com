@@ -840,3 +840,25 @@ body{background:linear-gradient(#cdd2bc8c,#cdd2bc8c),url(../images/cross-wallpap
 .hero-text-link{margin-left:.1rem}
 .newsletter-band .btn-gold{background:#dcbc6c;color:#29382b}
 .newsletter-band .btn-gold:hover{background:#ecd08a;color:#29382b}
+
+/* ---------- The Readers' Garden ---------- */
+.garden-first{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:center;max-width:940px;margin:0 auto clamp(2.5rem,6vw,4.5rem)}
+.garden-first blockquote{margin:0}
+.garden-first blockquote p{font-family:var(--font-display);font-style:italic;font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.35;color:#4c573e}
+.garden-name{font-size:1.15rem}
+.garden-name span{display:block;color:#765d2d;font-style:italic}
+.garden-photo{margin:0;padding:12px;background:#f2ead7;border:1px solid #cbb27a;box-shadow:0 14px 30px -18px #55462a88}
+.garden-photo img{width:100%;height:auto}
+.garden-empty{aspect-ratio:4/5;display:grid;place-items:center;background:#e4e8d8}
+.garden-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.garden-quote{margin:0;background:#fbeee9;border:1px solid #e3c4b6;padding:1.8rem 1.5rem}
+.garden-plot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9rem;min-height:200px;padding:1.5rem;text-align:center;border:1px dashed #b49a61;font-style:italic;font-size:1.15rem;transition:background .2s ease}
+.garden-plot img{width:38px}
+.garden-plot:hover{background:#fbeee9}
+@media(max-width:760px){.garden-first,.garden-grid{grid-template-columns:1fr}.garden-plot{min-height:140px}}
+
+/* Painted plate in the signup book */
+.fg-right{background:linear-gradient(270deg,#fbf0e2 82%,#d9ccb0)}
+.fg-left{background:linear-gradient(90deg,#fbf0e2 82%,#d9ccb0)}
+.fg-art{width:min(100%,190px);height:auto}
+.fg-right{padding-top:1rem;gap:.35rem}
