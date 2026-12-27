@@ -862,3 +862,13 @@ body{background:linear-gradient(#cdd2bc8c,#cdd2bc8c),url(../images/cross-wallpap
 .fg-left{background:linear-gradient(90deg,#fbf0e2 82%,#d9ccb0)}
 .fg-art{width:min(100%,190px);height:auto}
 .fg-right{padding-top:1rem;gap:.35rem}
+.garden-photo{display:block}
+.garden-photo figcaption{text-align:center;font-style:italic;padding:.8rem .4rem .2rem}
+.garden-blooms{align-items:center;margin-bottom:1.4rem}
+.garden-blooms .garden-quote{align-self:stretch;display:flex;flex-direction:column;justify-content:center;font-style:italic;font-size:1.2rem}
+.garden-quote footer{font-style:normal;color:#765d2d;font-size:1.05rem}
+.garden-name a{border-bottom:1px solid #a58b50}
+.garden-teaser .garden-first{margin-bottom:0}
+@media(max-width:760px){.garden-first .garden-photo{max-width:420px;margin:0 auto}}
+.garden-first blockquote p.garden-more{font-size:clamp(1.2rem,1.9vw,1.4rem);line-height:1.5}
+.garden-first blockquote p:first-child{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.15;margin-bottom:.45em}
