@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7.6 -2.1 62 62" role="img" aria-label="Windsown dandelion seed">
+  <g transform="rotate(27 32 32)">
+    <path d="M32 25 C31 34 33.2 44.3 31.6 53.3" fill="none" stroke="#596955" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M31.8 52.5 C27 52.8 27.5 58.3 31.8 60 C35.4 58.3 36 52.9 31.8 52.5Z" fill="#596955"/>
+    <g fill="none" stroke="#596955" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 26 Q19 22 8 9"/><path d="M32 25 Q23 17 20 4"/><path d="M32 25 Q31 14 32 2"/><path d="M32 25 Q41 16 44 4"/><path d="M32 26 Q47 22 56 9"/>
+      <path d="M32 25 Q16 25 5 19"/><path d="M32 26 Q48 26 59 19"/>
+    </g>
+    <circle cx="32" cy="25.5" r="2.7" fill="#B49459"/>
+  </g>
+</svg>
